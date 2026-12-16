@@ -4,7 +4,7 @@
 > 中文说明为主，English TL;DR 在文末。
 >
 > **背景**：Qwen3.5 是混合注意力架构（3/4 层 Gated DeltaNet + 1/4 层全注意力）。
-> 在 Windows + ROCm 上，没有官方优化的线性注意力内核 → 特征实现慢到没法训
+> 在 Windows + ROCm 上，没有官方优化的线性注意力内核 → PyTorch 参考实现慢到没法训
 > （30–38 s/step）。后来用 `triton-windows` + `flash-linear-attention (FLA)` 把内核
 > 跑起来，又遇到 **peft 把 lm_head 升成 fp32** 的大坑（单步 20 s）。本文记录
 > 全部 5 个坑的定位与修法，并附可复现脚本。
