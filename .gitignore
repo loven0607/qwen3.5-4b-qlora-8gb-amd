@@ -1,0 +1,14 @@
+.venv/
+models/
+datasets/
+outputs/
+wheels/
+tools/
+__pycache__/
+*.pyc
+*.log
+.workbuddy/
+eval/results/
+eval/lengths.json
+eval/trace.json
+tmp/

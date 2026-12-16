@@ -1,0 +1,20 @@
+{"id": 1, "q": "北京今天天气怎么样？", "should_call": true, "tool": "get_weather", "arg": "北京"}
+{"id": 2, "q": "上海明天会下雨吗？", "should_call": true, "tool": "get_weather", "arg": "上海"}
+{"id": 3, "q": "帮我算一下 128 乘以 7 等于多少。", "should_call": true, "tool": "calculate", "arg": "128"}
+{"id": 4, "q": "25 的平方等于多少？", "should_call": true, "tool": "calculate", "arg": "25"}
+{"id": 5, "q": "搜索一下最新的人工智能新闻。", "should_call": true, "tool": "search", "arg": "人工智能"}
+{"id": 6, "q": "帮我查一下量子计算是什么。", "should_call": true, "tool": "search", "arg": "量子"}
+{"id": 7, "q": "现在几点了？", "should_call": true, "tool": "get_time", "arg": ""}
+{"id": 8, "q": "深圳现在几点？", "should_call": true, "tool": "get_time", "arg": "深圳"}
+{"id": 9, "q": "广州的天气如何？", "should_call": true, "tool": "get_weather", "arg": "广州"}
+{"id": 10, "q": "(19.5 + 3.5) 乘以 2 等于多少？", "should_call": true, "tool": "calculate", "arg": "19.5"}
+{"id": 11, "q": "帮我搜一下成都的美食。", "should_call": true, "tool": "search", "arg": "成都"}
+{"id": 12, "q": "杭州今天气温多少度？", "should_call": true, "tool": "get_weather", "arg": "杭州"}
+{"id": 13, "q": "计算 1 加到 100 的结果。", "should_call": true, "tool": "calculate", "arg": ""}
+{"id": 14, "q": "查一下《三体》的评价。", "should_call": true, "tool": "search", "arg": "三体"}
+{"id": 15, "q": "东京现在是几点？", "should_call": true, "tool": "get_time", "arg": "东京"}
+{"id": 16, "q": "你好", "should_call": false}
+{"id": 17, "q": "你最喜欢什么颜色？", "should_call": false}
+{"id": 18, "q": "谢谢你帮我", "should_call": false}
+{"id": 19, "q": "给我讲个笑话", "should_call": false}
+{"id": 20, "q": "我今天心情不好，安慰我几句", "should_call": false}
